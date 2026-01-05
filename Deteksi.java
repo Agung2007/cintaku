@@ -26,9 +26,9 @@ public class Deteksi {
 
         // STATUS
         String status;
-        if (skor >= 6) status = "SEHAT ✅";
-        else if (skor >= 2) status = "PERLU PERBAIKAN ⚠️";
-        else status = "TIDAK SEHAT ❌";
+        if (skor >= 6) status = "SEHAT ";
+        else if (skor >= 2) status = "PERLU PERBAIKAN ";
+        else status = "TIDAK SEHAT ";
 
                 // OUTPUT 
         hasil.append("Skor Kebiasaan : ").append(skor).append("\n");
